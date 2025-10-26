@@ -1,0 +1,171 @@
+['ns1', 'ew24'] Jurong East
+['ns2'] Bukit Batok
+['ns3'] Bukit Gombak
+['ns4'] Choa Chu Kang
+['ns5'] Yew Tee
+['ns7'] Kranji
+['ns8'] Marsiling
+['ns9', 'te2'] Woodlands
+['ns10'] Admiralty
+['ns11'] Sembawang
+['ns12'] Canberra
+['ns13'] Yishun
+['ns14'] Khatib
+['ns15'] Yio Chu Kang
+['ns16'] Ang Mo Kio
+['ns17', 'cc15'] Bishan
+['ns18'] Braddell
+['ns19'] Toa Payoh
+['ns20'] Novena
+['ns21', 'dt11'] Newton
+['ns22', 'te14'] Orchard
+['ns23'] Somerset
+['ns24', 'ne6', 'cc1'] Dhoby Ghaut
+['ns25', 'ew13'] City Hall
+['ns26', 'ew14'] Raffles Place
+['ns27', 'ce2', 'te20'] Marina Bay
+['ns28'] Marina South Pier
+['ew1'] Pasir Ris
+['ew2', 'dt32'] Tampines
+['ew3'] Simei
+['ew4', 'cg0'] Tanah Merah
+['ew5'] Bedok
+['ew6'] Kembangan
+['ew7'] Eunos
+['ew8', 'cc9'] Paya Lebar
+['ew9'] Aljunied
+['ew10'] Kallang
+['ew11'] Lavender
+['ew12', 'dt14'] Bugis
+['ew13', 'ns25'] City Hall
+['ew14', 'ns26'] Raffles Place
+['ew15'] Tanjong Pagar
+['ew16', 'ne3', 'te17'] Outram Park
+['ew17'] Tiong Bahru
+['ew18'] Redhill
+['ew19'] Queenstown
+['ew20'] Commonwealth
+['ew21', 'cc22'] Buona Vista
+['ew22'] Dover
+['ew23'] Clementi
+['ew24', 'ns1'] Jurong East
+['ew25'] Chinese Garden
+['ew26'] Lakeside
+['ew27'] Boon Lay
+['ew28'] Pioneer
+['ew29'] Joo Koon
+['ew30'] Gul Circle
+['ew31'] Tuas Crescent
+['ew32'] Tuas West Road
+['ew33'] Tuas Link
+['cg1', 'dt35'] Expo
+['cg2'] Changi Airport
+['ne1', 'cc29'] HarbourFront
+['ne3', 'ew16', 'te17'] Outram Park
+['ne4', 'dt19'] Chinatown
+['ne5'] Clarke Quay
+['ne6', 'ns24', 'cc1'] Dhoby Ghaut
+['ne7', 'dt12'] Little India
+['ne8'] Farrer Park
+['ne9'] Boon Keng
+['ne10'] Potong Pasir
+['ne11'] Woodleigh
+['ne12', 'cc13'] Serangoon
+['ne13'] Kovan
+['ne14'] Hougang
+['ne15'] Buangkok
+['ne16'] Sengkang
+['ne17'] Punggol
+['ne18'] Punggol Coast
+['cc1', 'ns24', 'ne6'] Dhoby Ghaut
+['cc2'] Bras Basah
+['cc3'] Esplanade
+['cc4', 'ce0', 'dt15'] Promenade
+['cc5'] Nicoll Highway
+['cc6'] Stadium
+['cc7'] Mountbatten
+['cc8'] Dakota
+['cc9', 'ew8'] Paya Lebar
+['cc10', 'dt26'] MacPherson
+['cc11'] Tai Seng
+['cc12'] Bartley
+['cc13', 'ne12'] Serangoon
+['cc14'] Lorong Chuan
+['cc15', 'ns17'] Bishan
+['cc16'] Marymount
+['cc17', 'te9'] Caldecott
+['cc19', 'dt9'] Botanic Gardens
+['cc20'] Farrer Road
+['cc21'] Holland Village
+['cc22', 'ew21'] Buona Vista
+['cc23'] one-north
+['cc24'] Kent Ridge
+['cc25'] Haw Par Villa
+['cc26'] Pasir Panjang
+['cc27'] Labrador Park
+['cc28'] Telok Blangah
+['cc29', 'ne1'] HarbourFront
+['ce1', 'dt16'] Bayfront
+['ce2', 'ns27', 'te20'] Marina Bay
+['dt1'] Bukit Panjang
+['dt2'] Cashew
+['dt3'] Hillview
+['dt4'] Hume
+['dt5'] Beauty World
+['dt6'] King Albert Park
+['dt7'] Sixth Avenue
+['dt8'] Tan Kah Kee
+['dt9', 'cc19'] Botanic Gardens
+['dt10', 'te11'] Stevens
+['dt11', 'ns21'] Newton
+['dt12', 'ne7'] Little India
+['dt13'] Rochor
+['dt14', 'ew12'] Bugis
+['dt15', 'ce0', 'cc4'] Promenade
+['dt16', 'ce1'] Bayfront
+['dt17'] Downtown
+['dt18'] Telok Ayer
+['dt19', 'ne4'] Chinatown
+['dt20'] Fort Canning
+['dt21'] Bencoolen
+['dt22'] Jalan Besar
+['dt23'] Bendemeer
+['dt24'] Geylang Bahru
+['dt25'] Mattar
+['dt26', 'cc10'] MacPherson
+['dt27'] Ubi
+['dt28'] Kaki Bukit
+['dt29'] Bedok North
+['dt30'] Bedok Reservoir
+['dt31'] Tampines West
+['dt32', 'ew2'] Tampines
+['dt33'] Tampines East
+['dt34'] Upper Changi
+['dt35', 'cg1'] Expo
+['te1'] Woodlands North
+['te2', 'ns9'] Woodlands
+['te3'] Woodlands South
+['te4'] Springleaf
+['te5'] Lentor
+['te6'] Mayflower
+['te7'] Bright Hill
+['te8'] Upper Thomson
+['te9', 'cc17'] Caldecott
+['te11', 'dt10'] Stevens
+['te12'] Napier
+['te13'] Orchard Boulevard
+['te14', 'ns22'] Orchard
+['te15'] Great World
+['te16'] Havelock
+['te17', 'ew16', 'ne3'] Outram Park
+['te18'] Maxwell
+['te19'] Shenton Way
+['te20', 'ns27', 'ce2'] Marina Bay
+['te22'] Gardens by the Bay
+['te23'] Tanjong Rhu
+['te24'] Katong Park
+['te25'] Tanjong Katong
+['te26'] Marine Parade
+['te27'] Marine Terrace
+['te28'] Siglap
+['te29'] Bayshore
